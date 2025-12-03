@@ -1,0 +1,5 @@
+{
+  "name": "Time Accumulator Pro",
+  "description": "A smart time duration calculator that automatically handles unit conversion and accumulation (Months, Days, Hours, Minutes).",
+  "requestFramePermissions": []
+}
